@@ -1,0 +1,37 @@
+The Coder's Ballad
+
+Verse 1:
+Late at night, the terminal glows,
+A cursor blinks where nobody knows
+What lines will form, what bugs will hide,
+In semicolons placed with pride.
+
+Chorus:
+We write, we break, we build again,
+Through compile errors, now and then,
+A stack trace leads us through the dark,
+Each fixed bug leaves a little mark.
+
+Verse 2:
+The coffee's cold, the tests are red,
+A missing bracket — enough said.
+We trace the logic, line by line,
+Until the output reads just fine.
+
+Chorus:
+We write, we break, we build again,
+Through compile errors, now and then,
+A stack trace leads us through the dark,
+Each fixed bug leaves a little mark.
+
+Bridge:
+From "Hello, World!" to shipping day,
+We learned the craft along the way.
+No magic here, just patient hands
+And logic no one understands.
+
+Final Chorus:
+We write, we break, we build again,
+Through merge conflicts, now and then,
+The green checkmark shines through the dark —
+Each line of code, a lasting mark.
